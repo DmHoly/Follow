@@ -1,5 +1,7 @@
 # Follow
 
+[![CI](https://github.com/DmHoly/Follow/actions/workflows/ci.yml/badge.svg)](https://github.com/DmHoly/Follow/actions/workflows/ci.yml)
+
 Follow est un système de suivi façon **git, mais pour les expériences scientifiques**.
 
 Une expérience (recette de cuisine, structure de MOSFET, empilement de cellule solaire, plan de
